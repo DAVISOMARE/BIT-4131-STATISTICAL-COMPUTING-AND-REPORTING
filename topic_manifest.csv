@@ -1,0 +1,24 @@
+Topic,Topic name,Dataset,Code,Guide,Analysis output
+1,Measures of central tendency and dispersion,topic01_central_tendency_dispersion.csv,topic_codes/topic01.py,topic_reports/topic01_guide.md,outputs/topic01_analysis.txt
+2,Probability and conditional probability,topic02_probability_conditional.csv,topic_codes/topic02.py,topic_reports/topic02_guide.md,outputs/topic02_analysis.txt
+3,Probability distributions,topic03_probability_distributions.csv,topic_codes/topic03.py,topic_reports/topic03_guide.md,outputs/topic03_analysis.txt
+4,Sampling distributions and Central Limit Theorem,topic04_sampling_clt.csv,topic_codes/topic04.py,topic_reports/topic04_guide.md,outputs/topic04_analysis.txt
+5,Confidence intervals,topic05_confidence_intervals.csv,topic_codes/topic05.py,topic_reports/topic05_guide.md,outputs/topic05_analysis.txt
+6,Hypothesis testing,topic06_hypothesis_testing.csv,topic_codes/topic06.py,topic_reports/topic06_guide.md,outputs/topic06_analysis.txt
+7,Correlation and covariance,topic07_correlation_covariance.csv,topic_codes/topic07.py,topic_reports/topic07_guide.md,outputs/topic07_analysis.txt
+8,Linear regression and least squares,topic08_linear_regression.csv,topic_codes/topic08.py,topic_reports/topic08_guide.md,outputs/topic08_analysis.txt
+9,Matrix algebra in statistics,topic09_matrix_algebra.csv,topic_codes/topic09.py,topic_reports/topic09_guide.md,outputs/topic09_analysis.txt
+10,"Eigenvalues, eigenvectors and PCA",topic10_pca.csv,topic_codes/topic10.py,topic_reports/topic10_guide.md,outputs/topic10_analysis.txt
+11,Numerical optimization,topic11_optimization.csv,topic_codes/topic11.py,topic_reports/topic11_guide.md,outputs/topic11_analysis.txt
+12,Random numbers and Monte Carlo methods,topic12_monte_carlo.csv,topic_codes/topic12.py,topic_reports/topic12_guide.md,outputs/topic12_analysis.txt
+13,Time-series analysis,topic13_time_series.csv,topic_codes/topic13.py,topic_reports/topic13_guide.md,outputs/topic13_analysis.txt
+14,Statistical data visualization,topic14_visualization.csv,topic_codes/topic14.py,topic_reports/topic14_guide.md,outputs/topic14_analysis.txt
+15,Data transformation and normalization,topic15_transformation_normalization.csv,topic_codes/topic15.py,topic_reports/topic15_guide.md,outputs/topic15_analysis.txt
+16,ANOVA and experimental design,topic16_anova_design.csv,topic_codes/topic16.py,topic_reports/topic16_guide.md,outputs/topic16_analysis.txt
+17,Chi-square and categorical data analysis,topic17_chi_square_categorical.csv,topic_codes/topic17.py,topic_reports/topic17_guide.md,outputs/topic17_analysis.txt
+18,Logistic regression,topic18_logistic_regression.csv,topic_codes/topic18.py,topic_reports/topic18_guide.md,outputs/topic18_analysis.txt
+19,Non-parametric statistical methods,topic19_nonparametric.csv,topic_codes/topic19.py,topic_reports/topic19_guide.md,outputs/topic19_analysis.txt
+20,Bootstrap and resampling methods,topic20_bootstrap.csv,topic_codes/topic20.py,topic_reports/topic20_guide.md,outputs/topic20_analysis.txt
+21,Multivariate statistical analysis,topic21_multivariate.csv,topic_codes/topic21.py,topic_reports/topic21_guide.md,outputs/topic21_analysis.txt
+22,Missing-data analysis and imputation,topic22_missing_data.csv,topic_codes/topic22.py,topic_reports/topic22_guide.md,outputs/topic22_analysis.txt
+23,Statistical reporting and reproducible analysis,topic23_reproducible_reporting.csv,topic_codes/topic23.py,topic_reports/topic23_guide.md,outputs/topic23_analysis.txt

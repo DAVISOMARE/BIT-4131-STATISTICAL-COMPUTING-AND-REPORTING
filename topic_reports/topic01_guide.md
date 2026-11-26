@@ -1,0 +1,22 @@
+# Topic 01: Measures of central tendency and dispersion
+
+## 1. Theoretical explanation
+Mean, median, mode, variance, standard deviation, quartiles and boxplot.
+
+## 2. Mathematical formulation
+Mean: x̄ = Σxᵢ/n; median is middle ordered value; variance s² = Σ(xᵢ−x̄)²/(n−1); SD = √s²; IQR = Q₃−Q₁.
+
+## 3. Worked example and implementation
+Run `python topic_codes/topic01.py` from the project root. The script reads its own CSV dataset and prints the worked statistical analysis.
+
+## 4. Dataset analysis
+Dataset: `datasets/topic01_central_tendency_dispersion.csv`. This assignment package uses a reproducible synthetic dataset generated with NumPy seed 4131. It is topic-relevant demonstration data, not a real-world survey or Kaggle download. Synthetic data was used consistently to keep the archive self-contained and avoid licensing/privacy issues.
+
+## 5. Expected statistical output
+See `outputs/topic01_analysis.txt` after running the script. Output includes the required topic-specific statistics or model result.
+
+## 6. Interpretation
+Interpretation cues and a concise conclusion are included in the analysis output. Use the result with assumptions and limitations stated.
+
+## 7. Visualization
+Generated figures, where applicable, are saved in `figures/` with the topic number in the filename.

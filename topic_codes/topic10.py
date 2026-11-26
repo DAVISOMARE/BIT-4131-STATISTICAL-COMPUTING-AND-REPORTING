@@ -1,0 +1,12 @@
+"""Topic 10: Eigenvalues, eigenvectors and PCA. Run from project root: python topic_codes/topic10.py"""
+from pathlib import Path
+from analysis_runner import run
+
+ROOT = Path(__file__).resolve().parents[1]
+DATASET = ROOT / "datasets" / "topic10_pca.csv"
+if not DATASET.exists():
+    raise FileNotFoundError(f"Dataset not found: {DATASET}")
+results, figures = run(10, str(DATASET), str(ROOT))
+print(results)
+print("\\nSaved analysis to outputs/topic10_analysis.txt")
+print("Figures saved:", *figures, sep="\\n")
