@@ -1,8 +1,5 @@
 # BIT 4131 Statistical Computing and Reporting — 23-topic Python package
 
-## Assignment alignment
-This archive covers all 23 topics listed in the uploaded BIT 4131 assignment. Each topic has a named Python script (`topic01.py` … `topic23.py`), a matching named CSV dataset, a topic guide with theory and mathematical formulation, analysis output, and relevant figures.
-
 ## Important data note
 All 23 CSV datasets in this package are **synthetic demonstration datasets**, created with fixed NumPy random seed 4131. They are clearly labeled in the topic guides. Synthetic data was chosen to make the project fully self-contained, reproducible, and free of external download/licensing barriers. For presentation, replace a synthetic dataset with a sourced open dataset if your lecturer/group specifically requires a real-data source.
 
